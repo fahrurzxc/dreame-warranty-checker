@@ -1,5 +1,5 @@
 import assert from "node:assert/strict"
-import {estimate,verifiedCode} from "./warranty.ts"
+import {estimate,verifiedCode} from "./src/warranty.ts"
 const now=new Date("2026-12-23T10:00Z")
 const check=sn=>verifiedCode(sn,now)
 const sample=check("W0000D55BSG0000000")
