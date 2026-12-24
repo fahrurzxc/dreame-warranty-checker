@@ -1,0 +1,10 @@
+{
+  "name": "dreame-warranty-checker-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.mjs"
+  }
+}
