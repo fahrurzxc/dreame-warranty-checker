@@ -25,6 +25,6 @@ function LarkApp(){
   }catch{setMessage("Konfigurasi gagal disimpan. Silakan coba kembali.")}
   finally{setBusy(false)}
  }
- return <><App/>{editing&&<aside style={{padding:16,borderTop:"1px solid #ddd",background:"#fff",color:"#222"}}><strong>Konfigurasi Dreame Warranty Checker</strong><p>Tidak memerlukan sumber data Base. Nomor seri tidak disimpan.</p><button disabled={busy} onClick={save}>{busy?"Menyimpan…":"Simpan dan tambahkan"}</button><p role="status">{message}</p></aside>}</>
+ return <>{editing&&<aside style={{position:"sticky",top:0,zIndex:1000,padding:16,borderBottom:"1px solid #ddd",background:"#fff",color:"#222",boxShadow:"0 2px 8px #0002"}}><strong>Konfigurasi Dreame Warranty Checker</strong><p>Tidak memerlukan sumber data Base. Nomor seri tidak disimpan.</p><button style={{background:"#171717",color:"#fff",border:0,borderRadius:8,padding:"12px 20px",fontWeight:600,cursor:"pointer"}} disabled={busy} onClick={save}>{busy?"Menyimpan…":"Simpan dan tambahkan"}</button><p role="status">{message}</p></aside>}<App/></>
 }
 createRoot(document.getElementById("root")!).render(<LarkApp/>)
